@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+   <div id="page-loader">
+  <span class="loader"></span>
+</div>
+      <div class="top-nav">
+    <div class="logo" onclick="location.reload()"> Autorepair <span>.</span></div>
+    <div class="info">
+      <div class="address">
+        <div class="send-icon">
+          <div class="arrow"></div>
+        </div>
+        <span class="gray">ADDRESS <br>
+          <span> 721 New York NY 10016</span>
+        </span>
+      </div>
+      <div class="phone">
+        <div class="send-icon">
+          <div class="arrow"></div>
+        </div>
+        <span class="gray">CALL US <br>
+          <span> (+01) 123 456 7890</span>
+        </span>
+      </div>
+      <div class="social">
+        <a href="https://facebook.com" target="_self"><i class="fab fa-facebook"></i></a>
+        <a href="https://twitter.com" target="_self"><i class="fab fa-twitter"></i></a>
+        <a href="https://instagram.com" target="_self"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+  <nav class="navbar">
+    <div class="hamburger" id="hamburger">
+      ☰ Menu
+    </div>
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="Team.html">Team</a></li> 
+      <li><a href="service.html">Services</a></li>
+      <li><a href="project.html">Project</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="search">
+      <input type="search" placeholder="Search">
+      <i class="fa fa-search" onclick="location.reload()"></i>
+    </div>
+  </nav>
+<section class="hero">
+  <div class="hero-bg" style="background-image:linear-gradient(rgba(0, 0, 0, 0.537), rgba(0, 0, 0, 0.546)),url(aboutimg/bg_2.jpg);background-position: 50% -8.92709px;">
+  </div>
+   <div class="hero-overlay-content">
+    <div class="home-about">
+        <a href="index.html">Home <i class="fa-solid fa-angle-down fa-rotate-270"></i></a>
+        <a href="about.html">About <i class="fa-solid fa-angle-down fa-rotate-270"></i></a>
+    </div>
+    <h1>About Us</h1>
+  </div>
+</section>
+  <section class="about scroll-fade">
+    <div class="container about-grid">
+      <div class="video-box">
+        <img src="images/about.jpg" alt="">
+        <button class="play-btn">▶</button>
+      </div>
+      <div class="about-content animate">
+        <span class="tag">WELCOME TO AUTOREPAIR</span>
+        <h2>We help more than 45 years serving customer car</h2>
+        <p class="desc">
+          Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind
+          texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean. A
+          small river named Duden flows by their place and supplies it with the necessary regelialia. It is a
+          paradisematic country, in which roasted parts of sentences fly into your mouth.
+        </p>
+        <div class="tabs">
+          <button class="tab active" data-tab="mission">Our Mission</button>
+          <button class="tab" data-tab="vision">Our Vision</button>
+          <button class="tab" data-tab="value">Our Value</button>
+        </div>
+        <div class="tab-content">
+          <p id="tabText">
+            Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the
+            blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language
+            ocean.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+   <section class="counter-section">
+    <div class="counter-grid">
+      <div class="counter-box animate">
+        <h3 class="counter" data-target="45">0</h3>
+        <p>Years of Experienced</p>
+      </div>
+      <div class="counter-box animate">
+        <h3 class="counter" data-target="8500">0</h3>
+        <p>Project Completed</p>
+      </div>
+      <div class="counter-box animate">
+        <h3 class="counter" data-target="2342">0</h3>
+        <p>Happy Customers</p>
+      </div>
+      <div class="counter-box animate">
+        <h3 class="counter" data-target="30">0</h3>
+        <p>Award Winning</p>
+      </div>
+    </div>
+  </section>
+  <div class="video-modal">
+    <div class="video-container">
+      <iframe id="vimeoPlayer" src="https://vimeo.com/45830194" frameborder="0" allow="autoplay; fullscreen"
+        allowfullscreen></iframe>
+    </div>
+    <span class="close">✕</span>
+  </div>
+   <section class="consultation">
+    <div class="form-overlay">
+      <span class="small-title">BOOKING AN APPOINTMENT</span>
+      <h2>Free Consultation</h2>
+      <div class="select-box">
+        <div class="select-head">
+          <span id="selected">Select services</span>
+          <span class="arrow1"><i class="fa-solid fa-angle-down"></i></span>
+        </div>
+        <ul class="select-list">
+          <li>Oil Change</li>
+          <li>Engine Repair</li>
+          <li>Tire Change</li>
+          <li>Car Maintenance</li>
+        </ul>
+      </div>
+      <form id="consultForm">
+        <div class="two-col">
+          <input type="text" placeholder="Your Name">
+          <input type="text" placeholder="Vehicle number">
+        </div>
+        <div class="two-col">
+          <input type="date">
+          <input type="time">
+        </div>
+        <textarea placeholder="Message"></textarea>
+        <button class="send-btn">SEND MESSAGE</button>
+      </form>
+    </div>
+  </section>
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header animate">
+        <span>TESTIMONIES</span>
+        <h2>Happy Clients & Feedbacks</h2>
+      </div>
+      <div class="slider-wrapper animate-delay">
+        <div class="slider" id="slider">
+          <div class="card">
+            <div class="quote"> <span class="fa"></span></div>
+            <p>
+              Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the
+              blind texts.
+            </p>
+            <div class="user">
+              <img src="images/person_1.jpg">
+              <div>
+                <h4>Roger Scott</h4>
+                <span>Marketing Manager</span>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="quote"> <span class="fa"></span></div>
+            <p>
+              Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the
+              blind texts.
+            </p>
+            <div class="user">
+              <img src="images/person_2.jpg">
+              <div>
+                <h4>Roger Scott</h4>
+                <span>Marketing Manager</span>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="quote"> <span class="fa"></span></div>
+            <p>
+              Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the
+              blind texts.
+            </p>
+            <div class="user">
+              <img src="images/person_1.jpg">
+              <div>
+                <h4>Roger Scott</h4>
+                <span>Marketing Manager</span>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="quote"> <span class="fa"></span></div>
+            <p>
+              Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the
+              blind texts.
+            </p>
+            <div class="user">
+              <img src="images/person_3.jpg">
+              <div>
+                <h4>Roger Scott</h4>
+                <span>Marketing Manager</span>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="quote"> <span class="fa"></span></div>
+            <p>
+              Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the
+              blind texts.
+            </p>
+            <div class="user">
+              <img src="images/person_1.jpg">
+              <div>
+                <h4>Roger Scott</h4>
+                <span>Marketing Manager</span>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="quote">
+              <span class="fa"></span>
+            </div>
+            <p>
+              Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the
+              blind texts.
+            </p>
+            <div class="user">
+              <img src="images/person_2.jpg">
+              <div>
+                <h4>Roger Scott</h4>
+                <span>Marketing Manager</span>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="quote">
+              <span class="fa"></span>
+            </div>
+            <p>
+              Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the
+              blind texts.
+            </p>
+            <div class="user">
+              <img src="images/person_3.jpg">
+              <div>
+                <h4>Roger Scott</h4>
+                <span>Marketing Manager</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="dots1" id="dots"></div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-box">
+        <h2 class="footer-logo scroll-top">Autorepair<span>.</span></h2>
+        <p>
+          Far far away, behind the word mountains, far from the countries
+          Vokalia and Consonantia, there live the blind texts.
+        </p>
+        <div class="footer-icons">
+          <a href="#" class="icon"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="icon"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="icon"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-box2">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#" class="scroll-top">✔ &nbsp; Oil Change</a></li>
+          <li><a href="#" class="scroll-top">✔ &nbsp;Batteries</a></li>
+          <li><a href="#" class="scroll-top">✔&nbsp; Tow Truck</a></li>
+          <li><a href="#" class="scroll-top">✔ &nbsp;Tire Change</a></li>
+          <li><a href="#" class="scroll-top">✔ &nbsp;Engine Repair</a></li>
+        </ul>
+      </div>
+      <div class="footer-box3">
+        <h3>Contact Information</h3>
+        <p><i class="fas fa-location-dot"></i> 203 Fake St. Mountain View,<br> San Francisco, California, USA</p>
+        <p>
+          <a href="#" class="scroll-top">
+            <i class="fas fa-phone"></i> +2 392 3929 210
+          </a>
+        </p>
+        <p>
+          <a href="#" class="scroll-top">
+            <i class="fas fa-paper-plane"></i> info@yourdomain.com
+          </a>
+        </p>
+      </div>
+      <div class="footer-box4">
+        <h3>Business Hours</h3>
+        <p><strong>Opening Days:</strong></p>
+        <p>Monday – Friday : 9am to 20 pm
+          Saturday : 9am to 17 pm
+        </p>
+        <p><strong>Vacations:</strong></p>
+        <p>All Sunday Days All Official <br>Holidays</p>
+      </div>
+    </div>
+    <div class="copyright">
+      Copyright ©2026 All rights reserved | This template is made with ❤ by Colorlib
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

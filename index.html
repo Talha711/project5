@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto Repair</title>
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <div id="page-loader">
+  <span class="loader"></span>
+</div>
+  <div class="top-nav">
+    <div class="logo" onclick="location.reload()"> Autorepair <span>.</span></div>
+    <div class="info">
+      <div class="address">
+        <div class="send-icon">
+          <div class="arrow"></div>
+        </div>
+        <span class="gray">ADDRESS <br>
+          <span> 721 New York NY 10016</span>
+        </span>
+      </div>
+      <div class="phone">
+        <div class="send-icon">
+          <div class="arrow"></div>
+        </div>
+        <span class="gray">CALL US <br>
+          <span> (+01) 123 456 7890</span>
+        </span>
+      </div>
+      <div class="social">
+        <a href="https://facebook.com" target="_self"><i class="fab fa-facebook"></i></a>
+        <a href="https://twitter.com" target="_self"><i class="fab fa-twitter"></i></a>
+        <a href="https://instagram.com" target="_self"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+  <nav class="navbar">
+    <div class="hamburger" id="hamburger">
+      ☰ Menu
+    </div>
+    <ul id="menu">
+      <li class="active"><a href="#">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="service.html">Services</a></li>
+      <li><a href="project.html">Project</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="search">
+      <input type="search" placeholder="Search">
+      <i class="fa fa-search" onclick="location.reload()"></i>
+    </div>
+  </nav>
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="slide active"
+      style="background-image:linear-gradient(rgba(0, 0, 0, 0.274), rgba(0, 0, 0, 0.283)), url('images/bg_1.jpg');">
+      <div class="content">
+        <h5>WE ARE BEST CAR REPAIR SERVICES</h5>
+        <h1>Make your car last longer</h1>
+        <button onclick="location.reload()">Book an Appointment</button>
+      </div>
+    </div>
+    <div class="slide" style="
+    background-image:linear-gradient(rgba(0, 0, 0, 0.274), rgba(0, 0, 0, 0.283)), url('images/bg_2.jpg');">
+      <div class="content">
+        <h5>We care about your car</h5>
+        <h1>It's time to come to repair your car</h1>
+        <button onclick="location.reload()">Book an Appointment</button>
+      </div>
+    </div>
+    <div class="dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+    </div>
+  </section>
+  <div class="bottom-cta">
+    <div class="blue-cta">
+      <img src="images/Screenshot 2026-02-02 174334.png" alt="">
+      <p>Are you ready? <span>Let's repair it now!</span></p>
+    </div>
+    <button onclick="window.scrollTo({top:0,behavior:'smooth'})"> Book an Appointment</button>
+  </div>
+  <section class="services-section" id="services">
+    <div class="container1">
+      <div class="section-heading animate">
+        <span>WE OFFER SERVICES</span>
+        <h2>Our car services</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-box animate delay-1">
+          <div class="service-flex">
+            <div class="icon">
+              <img src="images/s1.png" alt="">
+            </div>
+            <div class="service-content">
+              <h3>Oil change</h3>
+              <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+              <a href="#" class="read-more">READ MORE</a>
+            </div>
+          </div>
+        </div>
+        <div class="service-box animate delay-2">
+          <div class="service-flex">
+            <div class="icon">
+              <img src="images/s2.png" alt="">
+            </div>
+            <div class="service-content">
+              <h3>Batteries</h3>
+              <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+              <a href="#" class="read-more">READ MORE</a>
+            </div>
+          </div>
+        </div>
+        <div class="service-box animate delay-3">
+          <div class="service-flex">
+            <div class="icon">
+              <img src="images/s3.png" alt="">
+            </div>
+            <div class="service-content">
+              <h3>Tow Truck</h3>
+              <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+              <a href="#" class="read-more">READ MORE</a>
+            </div>
+          </div>
+        </div>
+        <div class="service-box animate delay-4">
+          <div class="service-flex">
+            <div class="icon">
+              <img src="images/s4.png" alt="">
+            </div>
+            <div class="service-content">
+              <h3>Tire Change</h3>
+              <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+              <a href="#" class="read-more">READ MORE</a>
+            </div>
+          </div>
+        </div>
+        <div class="service-box animate delay-5">
+          <div class="service-flex">
+            <div class="icon">
+              <img src="images/s5.png" alt="">
+            </div>
+            <div class="service-content">
+              <h3>Engine Repair</h3>
+              <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+              <a href="#" class="read-more">READ MORE</a>
+            </div>
+          </div>
+        </div>
+        <div class="service-box animate delay-6">
+          <div class="service-flex">
+            <div class="icon">
+              <img src="images/s6.png" alt="">
+            </div>
+            <div class="service-content">
+              <h3>Car Maintenance</h3>
+              <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+              <a href="#" class="read-more">READ MORE</a>
+            </div>
+          </div>
+        </div>
+      </div>
+  </section>
+  <section class="about">
+    <div class="container about-grid">
+      <div class="video-box">
+        <img src="images/about.jpg" alt="">
+        <button class="play-btn">▶</button>
+      </div>
+      <div class="about-content animate">
+        <span class="tag">WELCOME TO AUTOREPAIR</span>
+        <h2>We help more than 45 years serving customer car</h2>
+        <p class="desc">
+          Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind
+          texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean. A
+          small river named Duden flows by their place and supplies it with the necessary regelialia. It is a
+          paradisematic country, in which roasted parts of sentences fly into your mouth.
+        </p>
+        <div class="tabs">
+          <button class="tab active" data-tab="mission">Our Mission</button>
+          <button class="tab" data-tab="vision">Our Vision</button>
+          <button class="tab" data-tab="value">Our Value</button>
+        </div>
+        <div class="tab-content">
+          <p id="tabText">
+            Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the
+            blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language
+            ocean.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="counter-section">
+    <div class="counter-grid">
+      <div class="counter-box animate">
+        <h3 class="counter" data-target="45">0</h3>
+        <p>Years of Experienced</p>
+      </div>
+      <div class="counter-box animate">
+        <h3 class="counter" data-target="8500">0</h3>
+        <p>Project Completed</p>
+      </div>
+      <div class="counter-box animate">
+        <h3 class="counter" data-target="2342">0</h3>
+        <p>Happy Customers</p>
+      </div>
+      <div class="counter-box animate">
+        <h3 class="counter" data-target="30">0</h3>
+        <p>Award Winning</p>
+      </div>
+    </div>
+  </section>
+  <div class="video-modal">
+    <div class="video-container">
+      <iframe id="vimeoPlayer" src="https://vimeo.com/45830194" frameborder="0" allow="autoplay; fullscreen"
+        allowfullscreen></iframe>
+    </div>
+    <span class="close">✕</span>
+  </div>
+  <section class="consultation">
+    <div class="form-overlay">
+      <span class="small-title">BOOKING AN APPOINTMENT</span>
+      <h2>Free Consultation</h2>
+      <div class="select-box">
+        <div class="select-head">
+          <span id="selected">Select services</span>
+          <span class="arrow1"><i class="fa-solid fa-angle-down"></i></span>
+        </div>
+        <ul class="select-list">
+          <li>Oil Change</li>
+          <li>Engine Repair</li>
+          <li>Tire Change</li>
+          <li>Car Maintenance</li>
+        </ul>
+      </div>
+      <form id="consultForm">
+        <div class="two-col">
+          <input type="text" placeholder="Your Name">
+          <input type="text" placeholder="Vehicle number">
+        </div>
+        <div class="two-col">
+          <input type="date">
+          <input type="time">
+        </div>
+        <textarea placeholder="Message"></textarea>
+        <button class="send-btn">SEND MESSAGE</button>
+      </form>
+    </div>
+  </section>
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header animate">
+        <span>TESTIMONIES</span>
+        <h2>Happy Clients & Feedbacks</h2>
+      </div>
+      <div class="slider-wrapper animate-delay">
+        <div class="slider" id="slider">
+          <div class="card">
+            <div class="quote"> <span class="fa"></span></div>
+            <p>
+              Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the
+              blind texts.
+            </p>
+            <div class="user">
+              <img src="images/person_1.jpg">
+              <div>
+                <h4>Roger Scott</h4>
+                <span>Marketing Manager</span>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="quote"> <span class="fa"></span></div>
+            <p>
+              Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the
+              blind texts.
+            </p>
+            <div class="user">
+              <img src="images/person_2.jpg">
+              <div>
+                <h4>Roger Scott</h4>
+                <span>Marketing Manager</span>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="quote"> <span class="fa"></span></div>
+            <p>
+              Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the
+              blind texts.
+            </p>
+            <div class="user">
+              <img src="images/person_1.jpg">
+              <div>
+                <h4>Roger Scott</h4>
+                <span>Marketing Manager</span>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="quote"> <span class="fa"></span></div>
+            <p>
+              Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the
+              blind texts.
+            </p>
+            <div class="user">
+              <img src="images/person_3.jpg">
+              <div>
+                <h4>Roger Scott</h4>
+                <span>Marketing Manager</span>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="quote"> <span class="fa"></span></div>
+            <p>
+              Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the
+              blind texts.
+            </p>
+            <div class="user">
+              <img src="images/person_1.jpg">
+              <div>
+                <h4>Roger Scott</h4>
+                <span>Marketing Manager</span>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="quote">
+              <span class="fa"></span>
+            </div>
+            <p>
+              Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the
+              blind texts.
+            </p>
+            <div class="user">
+              <img src="images/person_2.jpg">
+              <div>
+                <h4>Roger Scott</h4>
+                <span>Marketing Manager</span>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="quote">
+              <span class="fa"></span>
+            </div>
+            <p>
+              Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the
+              blind texts.
+            </p>
+            <div class="user">
+              <img src="images/person_3.jpg">
+              <div>
+                <h4>Roger Scott</h4>
+                <span>Marketing Manager</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="dots1" id="dots"></div>
+    </div>
+  </section>
+  <section class="blog-section" id="blog">
+    <div class="container">
+      <div class="blog-header animate">
+        <span>NEWS & BLOG</span>
+        <h2>Latest news from our blog</h2>
+      </div>
+      <div class="blog-grid animate-delay">
+        <div class="blog-card">
+          <a href="single-blog.html">
+            <img src="images/image_1.jpg" alt="">
+          </a>
+          <div class="blog-meta">
+            <img src="images/person_1.jpg">
+            <div>
+              <span>Posted by John Doe</span>
+              <small>24 February 2020</small>
+            </div>
+          </div>
+          <h3 class="blog-title">Best wheel alignment & air conditioning</h3>
+        </div>
+        <div class="blog-card">
+          <a href="single-blog.html">
+            <img src="images/image_2.jpg" alt="">
+          </a>
+          <div class="blog-meta">
+            <img src="images/person_2.jpg">
+            <div>
+              <span>Posted by John Doe</span>
+              <small>24 February 2020</small>
+            </div>
+          </div>
+          <h3 class="blog-title">Best wheel alignment & air conditioning</h3>
+        </div>
+        <div class="blog-card">
+          <a href="single-blog.html">
+            <img src="images/image_3.jpg" alt="">
+          </a>
+          <div class="blog-meta">
+            <img src="images/person_3.jpg">
+            <div>
+              <span>Posted by John Doe</span>
+              <small>24 February 2020</small>
+            </div>
+          </div>
+          <h3 class="blog-title">Best wheel alignment & air conditioning</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="pricing-section">
+    <div class="price-container">
+      <div class="pricing-heading">
+        <p class="sub-title">PRICE & PLANS</p>
+        <h2 class="main-title">Pricing</h2>
+      </div>
+      <div class="pricing-cards">
+        <div class="price-card">
+          <h3>FIRST PMS</h3>
+          <p class="price"><sup>$</sup>78.98</p>
+          <p class="price-desc">A small river named Duden flows by their place and supplies it with the necessary
+            regleialia.</p>
+          <button class="get-started">GET STARTED</button>
+        </div>
+        <div class="price-card">
+          <h3>ENGINE DIAGNOSTICS</h3>
+          <p class="price"><sup>$</sup>83.75</p>
+          <p class="price-desc">A small river named Duden flows by their place and supplies it with the necessary
+            regleialia.</p>
+          <button class="get-started">GET STARTED</button>
+        </div>
+        <div class="price-card">
+          <h3>TOW TRUCK</h3>
+          <p class="price"><sup>$</sup>85.00</p>
+          <p class="price-desc">A small river named Duden flows by their place and supplies it with the necessary
+            regleialia.</p>
+          <button class="get-started">GET STARTED</button>
+        </div>
+        <div class="price-card">
+          <h3>CAR WASH</h3>
+          <p class="price"><sup>$</sup>30.50</p>
+          <p class="price-desc">A small river named Duden flows by their place and supplies it with the necessary
+            regleialia.</p>
+          <button class="get-started">GET STARTED</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="projects">
+    <h5>PROJECTS</h5>
+    <h2>Done Projects</h2>
+    <div class="gallery">
+      <div class="gallery-card" data-index="0">
+        <img src="images/work-1.jpg" />
+        <div class="gallery-overlay">
+          <div class="gallery-circle">
+            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+          </div>
+          <div class="gallery-content">
+            <span>Oil Change</span>
+            <h3>Change Oil Completed</h3>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-card" data-index="1">
+        <img src="images/work-2.jpg" />
+        <div class="gallery-overlay">
+          <div class="gallery-circle">
+            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+          </div>
+          <div class="gallery-content">
+            <span>Engine</span>
+            <h3>Engine Repair</h3>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-card" data-index="2">
+        <img src="images/work-3.jpg" />
+        <div class="gallery-overlay">
+          <div class="gallery-circle">
+            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+          </div>
+          <div class="gallery-content">
+            <span>Engine</span>
+            <h3>Engine Repair</h3>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-card" data-index="3">
+        <img src="images/work-4.jpg" />
+        <div class="gallery-overlay">
+          <div class="gallery-circle">
+            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+          </div>
+          <div class="gallery-content">
+            <span>Tires</span>
+            <h3>Tire Replacement</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="modal">
+    <span class="gallery-close">&times;</span>
+    <img class="modal-img">
+  </div>
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-box">
+        <h2 class="footer-logo scroll-top">Autorepair<span>.</span></h2>
+        <p>
+          Far far away, behind the word mountains, far from the countries
+          Vokalia and Consonantia, there live the blind texts.
+        </p>
+        <div class="footer-icons">
+          <a href="#" class="icon"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="icon"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="icon"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-box2">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#" class="scroll-top">✔ &nbsp; Oil Change</a></li>
+          <li><a href="#" class="scroll-top">✔ &nbsp;Batteries</a></li>
+          <li><a href="#" class="scroll-top">✔&nbsp; Tow Truck</a></li>
+          <li><a href="#" class="scroll-top">✔ &nbsp;Tire Change</a></li>
+          <li><a href="#" class="scroll-top">✔ &nbsp;Engine Repair</a></li>
+        </ul>
+      </div>
+      <div class="footer-box3">
+        <h3>Contact Information</h3>
+        <p><i class="fas fa-location-dot"></i> 203 Fake St. Mountain View,<br> San Francisco, California, USA</p>
+        <p>
+          <a href="#" class="scroll-top">
+            <i class="fas fa-phone"></i> +2 392 3929 210
+          </a>
+        </p>
+        <p>
+          <a href="#" class="scroll-top">
+            <i class="fas fa-paper-plane"></i> info@yourdomain.com
+          </a>
+        </p>
+      </div>
+      <div class="footer-box4">
+        <h3>Business Hours</h3>
+        <p><strong>Opening Days:</strong></p>
+        <p>Monday – Friday : 9am to 20 pm
+          Saturday : 9am to 17 pm
+        </p>
+        <p><strong>Vacations:</strong></p>
+        <p>All Sunday Days All Official <br>Holidays</p>
+      </div>
+    </div>
+    <div class="copyright">
+      Copyright ©2026 All rights reserved | This template is made with ❤ by Colorlib
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
